@@ -85,7 +85,7 @@
     "tailwindcss": "^4.1.14",
     "tsx": "^4.23.15",
     "typescript": "~5.9.3",
-    "vite": "^6.2.3",
+    "vite": "^6.4.6",
     "vitest": "^4.1.11"
   },
   "allowScripts": {
